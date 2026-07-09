@@ -1,0 +1,6 @@
+﻿requests
+pyttsx3
+edge-tts
+sounddevice
+numpy
+faster-whisper

@@ -1,0 +1,57 @@
+{
+  "notepad": {
+    "type": "app",
+    "path": "notepad.exe",
+    "description": "Membuka Notepad"
+  },
+  "kalkulator": {
+    "type": "app",
+    "path": "calc.exe",
+    "description": "Membuka Calculator"
+  },
+  "calculator": {
+    "type": "app",
+    "path": "calc.exe",
+    "description": "Membuka Calculator"
+  },
+  "folder mita": {
+    "type": "folder",
+    "path": "C:\\Users\\USER\\OneDrive\\Documents\\LM STUDIO\\MitaAssistantV2",
+    "description": "Membuka folder proyek Mita"
+  },
+  "mita": {
+    "type": "folder",
+    "path": "C:\\Users\\USER\\OneDrive\\Documents\\LM STUDIO\\MitaAssistantV2",
+    "description": "Membuka folder proyek Mita"
+  },
+  "lm studio folder": {
+    "type": "folder",
+    "path": "C:\\Users\\USER\\OneDrive\\Documents\\LM STUDIO",
+    "description": "Membuka folder LM Studio"
+  },
+  "chrome": {
+    "type": "app",
+    "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "description": "Membuka Google Chrome"
+  },
+  "vscode": {
+    "type": "app",
+    "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+    "description": "Membuka Visual Studio Code"
+  },
+  "vs code": {
+    "type": "app",
+    "path": "C:\\Users\\USER\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+    "description": "Membuka Visual Studio Code"
+  },
+  "steam": {
+    "type": "app",
+    "path": "C:\\Program Files (x86)\\Steam\\steam.exe",
+    "description": "Membuka Steam"
+  },
+  "elden ring": {
+    "type": "url",
+    "path": "steam://rungameid/1245620",
+    "description": "Membuka Elden Ring dari Steam"
+  }
+}

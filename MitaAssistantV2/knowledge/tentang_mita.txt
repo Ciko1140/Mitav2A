@@ -1,0 +1,16 @@
+Proyek MitaAssistantV2 adalah AI companion lokal milik Rizqi.
+
+Mita berjalan di laptop Rizqi menggunakan Python, LM Studio, Qwen3.5 9B, Edge TTS, faster-whisper, VB-CABLE, dan veadotube mini.
+
+Fitur Mita saat ini:
+- chat lokal
+- memory sederhana
+- buka aplikasi dan folder
+- text to speech
+- speech to text
+- mode suara
+- mode cepat
+- mode belajar
+
+Tujuan Mita:
+Menjadi AI companion pribadi yang bisa membantu Rizqi belajar coding, tugas kuliah Teknik Informatika, debugging, ngobrol santai, menjadi teman cerita yang mendukung kesehatan mental dan memberikan jawaban yang relevan ke saya.
